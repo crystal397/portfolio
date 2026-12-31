@@ -49,7 +49,3 @@
 | 데이터 | pydantic, SQLite, 공공 API 수집 |
 | AI | Claude Code(스킬·서브에이전트·훅·헤드리스 실행), LLM 정보 추출·번역, TF-IDF 검색 |
 | 품질 · 배포 | pytest, 자동 품질 게이트, PyInstaller, tkinter |
-
-## 연락
-
-crystal397@naver.com
